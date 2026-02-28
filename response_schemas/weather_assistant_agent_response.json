@@ -1,0 +1,18 @@
+{
+  "agent_name": "Weather Assistant Agent",
+  "agent_id": "69a2e763944ebcd883b3b333",
+  "description": "Answers natural language weather queries, compares locations, summarizes forecasts, explains weather phenomena, and provides alert interpretations. Calls weather API for real-time data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "location": "string",
+    "query_type": "string"
+  },
+  "example_response": {
+    "response": "The weather assistant's conversational response to the user's query",
+    "location": "The location being discussed, if applicable",
+    "query_type": "Type of weather query: current, forecast, comparison, alert, general"
+  }
+}

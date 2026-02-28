@@ -1,0 +1,12 @@
+{
+  "agent_name": "Weather Assistant Agent",
+  "agent_id": "69a2e763944ebcd883b3b333",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response": "string - The weather assistant's conversational response",
+    "location": "string - The location being discussed",
+    "query_type": "string - Type of weather query"
+  }
+}
